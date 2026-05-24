@@ -1,0 +1,9 @@
+{
+  "ok": true,
+  "run_dir": "/Users/justinhart/Documents/personal/moroni-pet-run",
+  "spritesheet": "/Users/justinhart/Documents/personal/moroni-pet-run/final/spritesheet.webp",
+  "validation": "/Users/justinhart/Documents/personal/moroni-pet-run/final/validation.json",
+  "contact_sheet": "/Users/justinhart/Documents/personal/moroni-pet-run/qa/contact-sheet.png",
+  "review": "/Users/justinhart/Documents/personal/moroni-pet-run/qa/review.json",
+  "package": "/Users/justinhart/.codex/pets/moroni"
+}
